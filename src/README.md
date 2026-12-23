@@ -1,4 +1,4 @@
-# Code de PRISMA · v1.0.0
+# Code de PRISMA · v1.0.1
 
 La page prête à ouvrir est `../index.html`. La lecture du code ne nécessite aucune dépendance. Cette copie publique ne distribue pas de fichiers de création 3D ou audio séparés.
 

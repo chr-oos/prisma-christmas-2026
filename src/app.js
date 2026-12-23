@@ -218,7 +218,7 @@ async function start(){
  }
  const toggle=(id,val)=>$(id).setAttribute('aria-pressed',val)
  toggle('spin',auto);$('spin').onclick=()=>toggle('spin',auto=!auto)
- $('again').onclick=()=>{silenceMagic();silenceVoice();finishSpiral();elapsed=0;done=false;fly.reset();unlockSpiral()}
+ $('again').onclick=()=>{silenceMagic();silenceVoice();finishSpiral();elapsed=0;done=false;fly.reset();guide.restart();unlockSpiral()}
  const panel=document.querySelector('aside')
  function menu(show){panel.hidden=!show;$('openMenu').setAttribute('aria-expanded',show)}
  $('openMenu').onclick=()=>menu(panel.hidden);canvas.onclick=()=>menu(false)

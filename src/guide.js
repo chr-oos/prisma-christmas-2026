@@ -1,15 +1,10 @@
 import {silenceVoice,narrate,unlockVoice} from './sound.js'
 const $=id=>document.getElementById(id)
-const storageKey='prisma.guide.2026.1'
 const coarse=()=>matchMedia('(pointer:coarse)').matches
-function firstVisit(){
- try{return localStorage.getItem(storageKey)!=='seen'}catch{return true}
-}
-function markSeen(){try{localStorage.setItem(storageKey,'seen')}catch{}}
 export function createGuide(fly,card){
  const panel=$('lumaGuide'),title=$('guideTitle'),line=$('guideMessage'),action=$('guideAction'),dismiss=$('guideDismiss'),voice=$('guideVoice')
  const greeting=card.incoming
- let enabled=firstVisit()||!!greeting,received=!!greeting,voiced=true,waiting=false,key=''
+ let enabled=true,received=!!greeting,voiced=true,waiting=false,key=''
  voice.hidden=!(window.AudioContext||window.webkitAudioContext)
  function label(blocked=false){
   waiting=blocked
@@ -35,7 +30,7 @@ export function createGuide(fly,card){
   if(voiced)speak()
   else stopVoice()
  }
- function dismissGuide(){enabled=false;received=false;markSeen();stopVoice();panel.hidden=true;key=''}
+ function dismissGuide(){enabled=false;received=false;stopVoice();panel.hidden=true;key=''}
  dismiss.onclick=dismissGuide
  $('guideAgain').onclick=()=>{
   enabled=true;received=false;key=''
@@ -53,7 +48,7 @@ export function createGuide(fly,card){
   action.hidden=!button
   if(button){action.textContent=button;action.onclick=fn}
   panel.dataset.stage=id;line.scrollTop=panel.scrollTop=panel.firstElementChild.scrollTop=0
-  markSeen();speak()
+  speak()
  }
  function pause(){
   if(!panel.hidden)stopVoice()
@@ -87,5 +82,7 @@ export function createGuide(fly,card){
   }else pause()
  }
  function onModal(){if(!panel.hidden){pause()}}
- return {update,onModal,dismiss:dismissGuide}
+ // Renaissance commence une nouvelle expérience sans changer le choix de voix.
+ function restart(){pause();enabled=true;received=false;key=''}
+ return {update,onModal,dismiss:dismissGuide,restart}
 }

@@ -1,6 +1,6 @@
 {
   "name": "prisma-les-trois-voeux-de-luma",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "PRISMA — Les trois vœux de Luma",
   "scripts": {

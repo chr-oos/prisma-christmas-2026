@@ -2,7 +2,7 @@
 
 [![Le sapin en spirale de Luma, entouré de trois coffrets aux couleurs du Bénin](prisma.jpg)](https://chr-oos.github.io/prisma-christmas-2026/)
 
-**Christmas Dev Challenge 2026 · Bénin · v1.0.0**
+**Christmas Dev Challenge 2026 · Bénin · v1.0.1**
 
 Luma dessine un sapin dans la nuit. À chaque tour, un ruban de métal sombre capte un peu plus de lumière. Quand l’étoile s’allume, la petite fée a encore trois surprises à offrir.
 
@@ -19,7 +19,7 @@ Le vert, le jaune et le rouge reprennent les couleurs du drapeau béninois. Les 
 
 ## Son et affichage
 
-Le guide se présente lors de la première visite. Pour le retrouver, ouvre **Réglages → Guide de Luma**. La voix et les effets des sorts se règlent séparément. La préférence de réduction des animations permet d’arriver directement devant le sapin formé.
+Le guide se présente à chaque ouverture du site et lors de Renaissance. « Passer » le masque pour l’expérience en cours. Pour le retrouver, ouvre **Réglages → Guide de Luma**. La voix et les effets des sorts se règlent séparément. La préférence de réduction des animations permet d’arriver directement devant le sapin formé.
 
 ## Lancer le projet
 
