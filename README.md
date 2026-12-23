@@ -1,19 +1,36 @@
-# PRISMA · Bénin, Noël 2026
+# PRISMA — Les trois vœux de Luma
 
-Ouvrir index.html dans Chrome, Edge ou Firefox avec WebGL 2 activé. Tout est intégré au fichier, y compris le modèle. Aucun serveur ni accès réseau nécessaire. Pour publier sur un hébergement statique, déposer index.html à la racine. Ne pas exposer le fichier Blender de travail par inadvertance.
+[![Le sapin en spirale de Luma, entouré de trois coffrets aux couleurs du Bénin](prisma.jpg)](https://chr-oos.github.io/prisma-christmas-2026/)
 
-## Utilisation
+**Christmas Dev Challenge 2026 · Bénin · v1.0.0**
 
-L’ouverture dure environ six secondes. Si le système demande de réduire les animations, le sapin apparaît directement et la rotation automatique est coupée. Renaissance reste disponible.
-Déplacer le pointeur pour éclairer, glisser pour tourner, pincer ou utiliser la molette pour zoomer. Sur écran tactile, le doigt pilote la lumière pendant la rotation. Double clic ou Réglages > Recentrer pour revenir au cadrage initial. La rotation reprend après quatre secondes de repos si activée. Le bouton ⛶ masque les commandes. Échap les rétablit. Le son est synthétisé localement et coupé au départ.
+Luma dessine un sapin dans la nuit. À chaque tour, un ruban de métal sombre capte un peu plus de lumière. Quand l’étoile s’allume, la petite fée a encore trois surprises à offrir.
 
-## Modification avec PyCharm
+[Découvrir PRISMA](https://chr-oos.github.io/prisma-christmas-2026/)
 
-Ouvrir le dossier décompressé. Installer Node.js 22 ou 24. Dans le terminal du projet, exécuter npm ci puis node build.mjs. Relancer node build.mjs après chaque modification et actualiser index.html. La reconstruction utilise esbuild et Three.js. Le premier npm ci nécessite Internet.
+## À toi de jouer
 
-- page.html contient les commandes et le style.
-- app.js contient les shaders, la caméra, les particules et les interactions.
-- sapin.glb provient de la collection 01 • Spirale. Pour le remplacer dans Blender, sélectionner uniquement le ruban, les deux fils et l’étoile, exporter en GLB avec les modificateurs appliqués et conserver le matériau Champagne sur les filets. Garder les dimensions et l’origine de la scène.
-- index.html est le fichier généré. Toute modification directe sera écrasée.
+1. Suis Luma pendant la formation du sapin. Si tu n’entends rien, touche la scène. **Renaissance** rejoue l’ouverture.
+2. Fais glisser la vue pour tourner autour du sapin. Utilise la molette ou pince l’écran pour zoomer.
+3. Clique sur Luma ou touche-la pour faire apparaître trois coffrets. Ouvre-les dans l’ordre de ton choix.
+4. Choisis **Offrir la carte** pour écrire un mot et transmettre l’expérience.
 
-Les reflets sont calculés par shader avec une copie miroir atténuée au sol. Les particules sont échantillonnées sur le maillage. Le rendu temps réel diffère de Cycles. Three.js est distribué sous licence MIT, voir LICENSE-three.txt.
+Le vert, le jaune et le rouge reprennent les couleurs du drapeau béninois. Les trois coffrets renferment un baobab, une lanterne et un signe d’infini. Ils portent chacun un vœu, celui de l’espoir, de la lumière et de l’amour.
+
+## Son et affichage
+
+Le guide se présente lors de la première visite. Pour le retrouver, ouvre **Réglages → Guide de Luma**. La voix et les effets des sorts se règlent séparément. La préférence de réduction des animations permet d’arriver directement devant le sapin formé.
+
+## Lancer le projet
+
+Ouvre `index.html` dans un navigateur compatible WebGL 2. La scène, les modèles et les sons sont intégrés au fichier. Aucune installation n’est nécessaire. En local, les cartes s’offrent sous forme de fichiers HTML. Sur le site, le message personnalisé figure dans le lien et reste lisible par toute personne qui le reçoit.
+
+## Dans le dépôt
+
+- `index.html` contient la version autonome.
+- `prisma.jpg` illustre le projet et sert d’aperçu lors du partage.
+- `src/` regroupe le code de la scène, le guide, le partage, les fichiers npm et le script de construction. Les ressources de création ne sont pas fournies séparément. Pour reconstruire la page avec ses propres ressources compatibles, consulter [les instructions techniques](src/README.md).
+
+La scène utilise Three.js, WebGL 2, des shaders GLSL et Web Audio. Le travail de modélisation et d’animation a été réalisé avec Blender. La voix française de Luma est générée par IA. Le développement a bénéficié d’une assistance par IA.
+
+[Crédits et ressources](CREDITS.md) · [Licence de Three.js](LICENSE-three.txt)

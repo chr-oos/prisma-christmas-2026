@@ -1,0 +1,13 @@
+{
+  "name": "prisma-les-trois-voeux-de-luma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRISMA — Les trois vœux de Luma",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.173.0"
+  }
+}
