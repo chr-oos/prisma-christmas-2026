@@ -1,12 +1,36 @@
-# PRISMA — Les trois vœux de Luma
+# PRISMA Christmas 2026 — Les trois vœux de Luma
 
-[![Le sapin en spirale de Luma, entouré de trois coffrets aux couleurs du Bénin](prisma.jpg)](https://chr-oos.github.io/prisma-christmas-2026/)
+**An interactive 3D Christmas experience inspired by Benin.**
 
-**Christmas Dev Challenge 2026 · Bénin · v1.0.1**
+[![PRISMA — Le sapin en spirale de Luma, entouré de trois coffrets aux couleurs du Bénin](prisma.jpg)](https://chr-oos.github.io/prisma-christmas-2026/)
+
+**[Launch the experience · Découvrir PRISMA](https://chr-oos.github.io/prisma-christmas-2026/)**
+
+Christmas Dev Challenge 2026 · Bénin · v1.0.1
+
+## About the experience
+
+PRISMA combines immersive 3D storytelling, creative coding and Beninese cultural references. Luma, a small fairy, brings an illuminated spiral-shaped Christmas tree to life and reveals three interactive gifts representing hope, light and love.
+
+- Explore the scene in 3D, using rotation and zoom.
+- Meet Luma and discover three symbolic gifts.
+- Personalize and share a Christmas greeting.
+- Experience French voice guidance and magical sound effects, with optional reduced motion.
+
+## Technologies
+
+| Area | Tools |
+| --- | --- |
+| Real-time 3D | Three.js, WebGL 2 |
+| Visual effects | GLSL shaders |
+| 3D modeling and animation | Blender |
+| Web experience | HTML, CSS, JavaScript, Web Audio |
+| Creative workflow | AI-assisted development and AI-generated French voice |
+| Hosting | GitHub Pages |
+
+## L’histoire
 
 Luma dessine un sapin dans la nuit. À chaque tour, un ruban de métal sombre capte un peu plus de lumière. Quand l’étoile s’allume, la petite fée a encore trois surprises à offrir.
-
-[Découvrir PRISMA](https://chr-oos.github.io/prisma-christmas-2026/)
 
 ## À toi de jouer
 
